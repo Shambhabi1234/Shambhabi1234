@@ -1,18 +1,19 @@
+
 <h1 align="center">Hi 👋, I'm Shambhabi Sen</h1>
-<h3 align="center">Final-year ECE Student | Full Stack Developer | VLSI Researcher</h3>
+<h3 align="center">ECE Graduate (2026) | Full Stack Developer | VLSI Researcher</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&color=6366F1&size=22&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;VLSI+Researcher;Open+to+Opportunities+2026" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&color=6366F1&size=22&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;VLSI+Researcher;Open+to+Full-Time+Opportunities" />
 </p>
 
 ---
 
-🎓 **B.Tech ECE** — Dr. B.C. Roy Engineering College, Durgapur (2022–2026)  
+🎓 **B.Tech ECE Graduate** — Dr. B.C. Roy Engineering College, Durgapur (2022–2026)  
 💡 I build things from **transistor level to full-stack web apps**  
-🔭 Currently working on **VLSI Design & MERN Stack Projects**  
+🔭 Interested in **VLSI Design & MERN Stack Development**  
 📍 Durgapur, West Bengal, India  
 📬 Reach me at **senshambhabi@gmail.com**  
-🌐 Portfolio: [shambhabi1234.github.io](https://Shambhabi1234.github.io)
+🌐 Portfolio: [shambhabi1234.github.io](https://shambhabi1234.github.io/)
 
 ---
 
@@ -64,7 +65,7 @@
   <a href="https://leetcode.com/u/SammyAlgo/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://Shambhabi1234.github.io" target="_blank">
+  <a href="https://shambhabi1234.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="mailto:senshambhabi@gmail.com">
